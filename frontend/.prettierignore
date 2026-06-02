@@ -1,0 +1,14 @@
+# Ignorar arquivos específicos
+src/index.css
+src/App.jsx
+src/main.jsx
+
+# Ignorar arquivos na raiz do frontend
+/*.js
+/*.jsx
+/*.ts
+/*.tsx
+
+# (opcional)
+node_modules
+dist

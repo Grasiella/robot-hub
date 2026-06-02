@@ -1,0 +1,14 @@
+[Unit]
+Description=Leo Rover ROS2 Launch (jetson-01)
+After=network.target
+
+[Service]
+User=jetson-01
+WorkingDirectory=/home/jetson-01
+Environment=ROS_DOMAIN_ID=1
+ExecStart=/bin/bash -c "source /home/jetson-01/ros_ws/install/setup.bash && ros2 launch leo_real leo_real.launch.py enable_supervisor:=true"
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

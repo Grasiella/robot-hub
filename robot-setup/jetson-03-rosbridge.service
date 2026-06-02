@@ -1,0 +1,14 @@
+[Unit]
+Description=ROSBridge WebSocket (jetson-03)
+After=network.target
+
+[Service]
+User=jetson-03
+WorkingDirectory=/home/jetson-03
+Environment=ROS_DOMAIN_ID=3
+ExecStart=/bin/bash -c "source /home/jetson-03/ros_ws/install/setup.bash && ros2 run rosbridge_server rosbridge_websocket --ros-args -p address:=0.0.0.0 -p port:=9090"
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

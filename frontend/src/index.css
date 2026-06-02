@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.btn {
+    @apply h-12 w-12 flex items-center justify-center rounded-xl 
+    bg-slate-700/50 border border-slate-600
+    transition-all duration-200;
+}
+
+body {
+    background: radial-gradient(circle at top, rgba(99,102,241,0.15), transparent 40%);
+}
